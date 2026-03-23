@@ -1,0 +1,3 @@
+Income,salary,30000.0,2026-03-23
+Expense,food,400.0,2026-03-23
+Expense,trip,4000.0,2026-03-23
